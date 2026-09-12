@@ -1,0 +1,19 @@
+entry text_input() {
+    |is_invalid_text {
+        raise error
+    } {
+        |to_int
+        |(clean_input) {
+            // do something with that input
+            return finished
+        }
+        |std_out
+        // I could return the output by adding the following line
+        // |return
+    }
+}
+
+def cleanup_input (str | null) {
+    | var text
+    if (text)
+}
